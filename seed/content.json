@@ -1,0 +1,281 @@
+{
+ "site": {
+  "name": "Lohitha Boutique",
+  "phone": "96768 91995",
+  "youtube": "https://www.youtube.com/@Lohitha_Arts",
+  "instagram": "https://www.instagram.com/lohithaartsandembroideries",
+  "tab_title": "Lohitha Boutique, Medipally: maggam, embroidery and made-to-measure blouses",
+  "description": "Maggam handwork, computer embroidery and made-to-measure blouses from Lohitha Boutique in Medipally, Hyderabad.",
+  "search_engines": false
+ },
+ "hero": {
+  "title": "Blouses worth turning around for",
+  "text": "Maggam handwork, computer embroidery and made-to-measure stitching, finished at our boutique in Medipally, Hyderabad.",
+  "left_image": "/media/h_bird.webp",
+  "left_alt": "Pink blouse with a golden beaded bird",
+  "main_image": "/media/h_net.webp",
+  "main_alt": "Deep purple silk blouse with a net window edged in gold and pearl maggam work",
+  "right_image": "/media/h_pal.webp",
+  "right_alt": "Red bridal blouse with an embroidered palanquin procession"
+ },
+ "stats": {
+  "rating": 4.4,
+  "reviews": 58,
+  "five_star": 47,
+  "subscribers": 33500,
+  "views": 14
+ },
+ "gallery": {
+  "heading": "From our worktable",
+  "intro": "Real blouses made at the boutique. Tap one to look closer, then ask us to make it in your colour.",
+  "items": [
+   {
+    "image": "/media/g_bird.webp",
+    "title": "Golden bird",
+    "caption": "Maggam on pink stripes",
+    "category": "maggam",
+    "description": "A beaded bird on a flowering branch, with sequin sprigs across a woven stripe.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_white.webp",
+    "title": "Stone-set white",
+    "caption": "Maggam necklace neck",
+    "category": "maggam",
+    "description": "White silk with a jewelled collar of coloured stones, made to go with many sarees.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_cuff.webp",
+    "title": "Scalloped cuffs",
+    "caption": "Bridal sleeve work",
+    "category": "bridal",
+    "description": "Deep gold sleeve borders with cream flowers and a shell-edged hem.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_palanquin.webp",
+    "title": "Palanquin window",
+    "caption": "Bridal, all-over vine",
+    "category": "bridal",
+    "description": "A wedding procession sits inside an arched back window, under a fringe of beads.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_panel.webp",
+    "title": "Bird panels",
+    "caption": "Embroidery with beaded outline",
+    "category": "computer",
+    "description": "Framed birds in blue, pink and orange on white silk sleeves.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_net.webp",
+    "title": "Net diamond",
+    "caption": "Maggam on purple silk",
+    "category": "maggam",
+    "description": "A sheer net window with a leaf-shaped drop, edged in gold and pearl.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_kolam.webp",
+    "title": "Kolam temple",
+    "caption": "Kolam line work",
+    "category": "computer",
+    "description": "A temple drawn as one looping kolam, over a gold zari border.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_rani.webp",
+    "title": "Rani scallop",
+    "caption": "Maggam neckline",
+    "category": "maggam",
+    "description": "Bright rani pink with a scalloped neckline of gold flowers.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_vine.webp",
+    "title": "Golden vine",
+    "caption": "Bridal, all-over work",
+    "category": "bridal",
+    "description": "Raised leaves and pearl-centred flowers covering the whole sleeve.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_garden.webp",
+    "title": "Garden front",
+    "caption": "Computer embroidery",
+    "category": "computer",
+    "description": "Blue, pink and turquoise flowers climbing a cream, scallop-edged front.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_necklace.webp",
+    "title": "Necklace neck",
+    "caption": "Maggam with matching saree",
+    "category": "maggam",
+    "description": "Gold leaf work around the neck and sprigs all over, matched to the saree.",
+    "visible": true
+   },
+   {
+    "image": "/media/g_chain.webp",
+    "title": "Waist chain",
+    "caption": "Maggam back",
+    "category": "maggam",
+    "description": "Beaded strands meet at a flower medallion with a small tassel.",
+    "visible": true
+   }
+  ]
+ },
+ "founder": {
+  "show": true,
+  "heading": "Meet Lohitha",
+  "role": "Founder, Lohitha Boutique",
+  "image": "/media/founder.webp",
+  "alt": "Lohitha, founder of Lohitha Boutique, in a silk saree holding a plate of lit lamps",
+  "text": "If you have watched our videos, you already know her. Lohitha holds each blouse up to the camera and talks through the work in Telugu, from the first motif to the finished sleeve.\n\nVisit the boutique and she can help you choose the same way, with your saree on the table.",
+  "milestones": [
+   {
+    "when": "April 2023",
+    "what": "Lohitha Arts & Embroideries opens its YouTube channel"
+   },
+   {
+    "when": "August 2024",
+    "what": "The new store opens in Medipally, with embroidery machines on site"
+   },
+   {
+    "when": "Today",
+    "what": "More than 800 videos and a community of 33,500 subscribers"
+   }
+  ]
+ },
+ "craft": {
+  "heading": "Two ways to work a blouse",
+  "intro": "Some brides want every bead placed by hand. Some want crisp, colourful thread work. We do both, and often combine them on one blouse.",
+  "cards": [
+   {
+    "image": "/media/chain.webp",
+    "alt": "Red blouse back with beaded strands meeting at a flower medallion",
+    "title": "మగ్గం Maggam, by hand",
+    "text": "The cloth is stretched tight on a wooden frame and worked with a hooked needle, adding zari, beads, stones and pearls one at a time. Choose it for bridal blouses and heirloom silks."
+   },
+   {
+    "image": "/media/garden.webp",
+    "alt": "Cream blouse with blue, pink and turquoise embroidered flowers",
+    "title": "Computer embroidery",
+    "text": "The design is drawn digitally and stitched by machine in coloured thread, so every repeat matches. Choose it for florals, net work and everyday festive wear."
+   }
+  ]
+ },
+ "studio": {
+  "show": true,
+  "heading": "Design your blouse",
+  "intro": "Pick a back neck, a silk and a style of work. Send us the idea and we’ll take it from there."
+ },
+ "services": {
+  "heading": "What we do",
+  "items": [
+   {
+    "title": "Bridal blouses",
+    "text": "Heavy maggam, all-over work and motif windows, planned around your wedding saree."
+   },
+   {
+    "title": "Custom stitching",
+    "text": "Pattern blouses, collar necks and net backs, cut to your measurements."
+   },
+   {
+    "title": "Embroidery on your fabric",
+    "text": "Bring your blouse piece. We match thread and stones to the exact saree colour."
+   },
+   {
+    "title": "Ready-to-wear blouses",
+    "text": "Finished maggam and embroidered blouses you can pick up and wear."
+   },
+   {
+    "title": "Sarees and pre-pleating",
+    "text": "Festive sarees, plus pre-pleating so draping on the day is quick."
+   },
+   {
+    "title": "Bulk orders",
+    "text": "Matching sets for families, functions and shops. We have sent bulk orders as far as the USA."
+   }
+  ]
+ },
+ "steps": {
+  "heading": "How an order works",
+  "items": [
+   {
+    "image": "/media/s1.webp",
+    "alt": "Folds of a saree with a woven gold border",
+    "title": "Send your saree",
+    "text": "Share a photo on WhatsApp, or bring it to the boutique."
+   },
+   {
+    "image": "/media/s2.webp",
+    "alt": "Purple sleeve with framed bird embroidery",
+    "title": "Choose the work",
+    "text": "We suggest neck, sleeve and motif ideas that suit the weave."
+   },
+   {
+    "image": "/media/s3.webp",
+    "alt": "Red silk blouse with a jewelled necklace design, held up for fit",
+    "title": "Get measured",
+    "text": "Visit us, or give us a blouse that already fits you well."
+   },
+   {
+    "image": "/media/s4.webp",
+    "alt": "Pink sleeve with heavy gold flowers and borders",
+    "title": "Collect or get it delivered",
+    "text": "Try it on in store, or ask us about delivery."
+   }
+  ]
+ },
+ "videos": {
+  "show": true,
+  "heading": "Watch the work up close",
+  "intro": "New designs go up on our channel first, in Telugu.",
+  "items": [
+   {
+    "url": "https://www.youtube.com/shorts/bxirDOsUhko",
+    "image": "/media/v1.webp",
+    "title": "Bridal work blouses"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/8rUo1vpqGqo",
+    "image": "/media/v2.webp",
+    "title": "All-over bridal work"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/GVPMfTAsDCU",
+    "image": "/media/v3.webp",
+    "title": "Kolam work blouses"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/y6RhTRWE54U",
+    "image": "/media/v4.webp",
+    "title": "Handcrafted maggam blouses"
+   }
+  ]
+ },
+ "reviews": {
+  "show": true,
+  "heading": "What customers say",
+  "items": [
+   {
+    "text": "Good service and the work will be neat and good with reasonable prices",
+    "source": "Google review"
+   },
+   {
+    "text": "Good experience with this boutique",
+    "source": "From a Google review"
+   }
+  ]
+ },
+ "visit": {
+  "heading": "Come and feel the silk",
+  "address": "Ground floor, Om Sai Home, Street No. 1, P&T Colony, Medipally, Boduppal, Hyderabad 500092",
+  "hours": "Monday to Saturday, 10 am to 8 pm\nSunday, 11 am to 6 pm",
+  "directions": "https://maps.google.com/maps?cid=3105635005904352597",
+  "map": "17.4066398,78.5924206 (Lohitha Boutique)"
+ }
+}

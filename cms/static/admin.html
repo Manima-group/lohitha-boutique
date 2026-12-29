@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Edit website, Lohitha Boutique</title>
+<link rel="icon" href="/static/logo.png">
+<link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+<main id="login" class="login" hidden>
+ <form>
+  <img src="/static/logo.png" alt="" width="84" height="84">
+  <h1>Edit your website</h1>
+  <label for="pw">Password</label>
+  <input id="pw" type="password" autocomplete="current-password" required>
+  <p class="err" role="alert"></p>
+  <button class="btn main">Sign in</button>
+ </form>
+</main>
+
+<div id="app" hidden>
+ <header>
+  <img src="/static/logo.png" alt="" width="40" height="40">
+  <div class="who"><b>Lohitha Boutique</b><span id="status" role="status"></span></div>
+  <button class="btn" id="undoAll" hidden>Undo changes</button>
+  <button class="btn" id="showPreview">Preview</button>
+  <button class="btn main" id="publish">Publish</button>
+ </header>
+ <nav aria-label="Parts of the website" id="nav"></nav>
+ <section id="form" aria-live="off"></section>
+ <aside id="preview" aria-label="Preview">
+  <div class="pbar"><span>Preview, not public yet</span><div class="seg" role="group" aria-label="Preview size"><button aria-pressed="true" data-w="phone">Phone</button><button aria-pressed="false" data-w="full">Computer</button></div><button class="btn" id="hidePreview">Back to editing</button></div>
+  <div class="stagep"><iframe title="Preview of the website"></iframe></div>
+ </aside>
+</div>
+
+<dialog id="pick" aria-labelledby="pickT">
+ <div class="dh"><h2 id="pickT">Choose a photo</h2><button class="btn" data-close>Close</button></div>
+ <label class="btn main up">Upload a new photo<input type="file" accept="image/jpeg,image/png,image/webp"></label>
+ <p class="err" role="alert"></p>
+ <div class="lib"></div>
+</dialog>
+<dialog id="ask" aria-labelledby="askT"><h2 id="askT"></h2><p></p><div class="row"><button class="btn" data-close>Cancel</button><button class="btn main" id="askYes"></button></div></dialog>
+<div id="toast" role="status" hidden><span></span><button hidden></button></div>
+<script src="/static/admin.js"></script>
+</body>
+</html>

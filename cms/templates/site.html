@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ c.site.tab_title }}</title>
+<meta name="description" content="{{ c.site.description }}">
+{% if not c.site.search_engines or preview %}<meta name="robots" content="noindex">{% endif %}
+<style>
+{{ css|safe }}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="cusp" clipPathUnits="objectBoundingBox"><path transform="scale(.01 .00806452)" d="M0 124V58C-1 49 3 43 10 41C10 30 17 24 26 24C29 14 41 11 50 0C59 11 71 14 74 24C83 24 90 30 90 41C97 43 101 49 100 58V124Z"/></clipPath><pattern id="satin" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><rect width="15" height="15" fill="#122B80"/><rect width="8" height="15" fill="#1F42AC"/></pattern><pattern id="satinW" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><rect width="15" height="15" fill="#5E0F33"/><rect width="8" height="15" fill="#86194A"/></pattern><clipPath id="cuspT" clipPathUnits="objectBoundingBox"><path transform="scale(.01 .005263158)" d="M0 190V58C-1 49 3 43 10 41C10 30 17 24 26 24C29 14 41 11 50 0C59 11 71 14 74 24C83 24 90 30 90 41C97 43 101 49 100 58V190Z"/></clipPath>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+</defs></svg>
+
+<header class="top"><div class="wrap">
+ <a class="brand" href="#home"><img src="/static/logo.png" alt=""><b>{{ c.site.name }}</b></a>
+ <nav aria-label="Main"><a href="#blouses">Blouses</a>{% if c.founder.show %}<a href="#founder">Our founder</a>{% endif %}{% if c.studio.show %}<a href="#studio">Design yours</a>{% endif %}<a href="#services">Services</a>{% if c.videos.show %}<a href="#videos">Videos</a>{% endif %}<a href="#visit">Visit</a></nav>
+ <a class="btn" data-wa="Hi {{ c.site.name }}, I'd like to ask about a blouse."><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="wrap">
+ <div class="say">
+  <h1>{{ c.hero.title }}</h1>
+  <p>{{ c.hero.text }}</p>
+  <div class="act"><a class="btn b" href="#blouses">See the blouses</a>{% if c.studio.show %}<a class="link" href="#studio">Design your own</a>{% endif %}</div>
+ </div>
+ <div class="trio"><div class="arch" data-arch="small"><div class="pic"><img src="{{ c.hero.left_image }}" alt="{{ c.hero.left_alt }}"></div></div><div class="arch" data-arch="big"><div class="pic"><img src="{{ c.hero.main_image }}" alt="{{ c.hero.main_alt }}">{% if c.hero.main_image == "/media/h_net.webp" %}<i class="glint" style="left:47.7%;top:75.8%;animation-delay:0.4s"></i><i class="glint" style="left:11%;top:35%;animation-delay:1.5s"></i><i class="glint" style="left:91%;top:37%;animation-delay:2.7s"></i><i class="glint" style="left:65%;top:62%;animation-delay:3.4s"></i><i class="glint" style="left:24%;top:56%;animation-delay:2.1s"></i><i class="glint" style="left:52%;top:46%;animation-delay:4.2s"></i>{% endif %}</div></div><div class="arch" data-arch="small"><div class="pic"><img src="{{ c.hero.right_image }}" alt="{{ c.hero.right_alt }}"></div></div></div>
+</div><div class="temple"></div></section>
+
+<section class="proof" id="numbers" aria-label="At a glance"><ul class="wrap">
+ <li><span class="num" data-n="{{ c.stats.rating }}" data-d="1" data-s="★">{{ c.stats.rating }}</span>rating on Google</li>
+ <li><span class="num" data-n="{{ c.stats.reviews }}">{{ c.stats.reviews }}</span>Google reviews</li>
+ <li><span class="num" data-n="{{ c.stats.subscribers }}" data-s="+">{{ c.stats.subscribers }}</span>YouTube subscribers</li>
+ <li><span class="num" data-n="{{ c.stats.views }}" data-s="million+">{{ c.stats.views }}</span>views on our videos</li>
+</ul></section>
+
+<section class="sec wrap" id="blouses">
+ {{ heading(c.gallery.heading) }}
+ <p class="lede">{{ c.gallery.intro }}</p>
+ <div class="chips" role="group" aria-label="Filter blouses"></div>
+ <ul class="wall"></ul>
+</section>
+
+{% if c.founder.show %}<div class="temple"></div><section class="founder sec" id="founder"><div class="wrap fg">
+ <div class="arch" data-arch="full"><div class="pic"><img src="{{ c.founder.image }}" alt="{{ c.founder.alt }}"></div></div>
+ <div>
+  {{ heading(c.founder.heading, true) }}
+  <p class="role">{{ c.founder.role }}</p>
+  {% for p in paragraphs(c.founder.text) %}<p class="t">{{ p }}</p>
+  {% endfor %}
+  <ul class="when">
+   {% for m in c.founder.milestones %}<li><b>{{ m.when }}</b><span>{{ m.what }}</span></li>
+   {% endfor %}</ul>
+ </div>
+</div></section>{% endif %}
+
+<section class="craft sec" id="craft"><div class="wrap">
+ {{ heading(c.craft.heading) }}
+ <p class="lede">{{ c.craft.intro }}</p>
+ <div class="two">
+  {% for a in c.craft.cards %}<article><span class="ph" data-sew="view"><img src="{{ a.image }}" alt="{{ a.alt }}" loading="lazy"></span><h3>{{ a.title }}</h3><p>{{ a.text }}</p></article>
+  {% endfor %}
+ </div>
+</div></section>
+
+<section class="sec wrap" id="studio"{% if not c.studio.show %} hidden{% endif %}>
+ {{ heading(c.studio.heading) }}
+ <p class="lede">{{ c.studio.intro }}</p>
+ <div class="studio">
+  <div class="stage" data-sew="view"><svg viewBox="30 30 340 285" role="img" aria-labelledby="svgt"><title id="svgt">Preview of your blouse from the back</title><g id="bl"></g></svg></div>
+  <div>
+   <fieldset class="opt"><legend>Back neck</legend><div id="oN"></div></fieldset>
+   <fieldset class="opt"><legend>Silk colour</legend><div id="oC"></div></fieldset>
+   <fieldset class="opt"><legend>Work</legend><div id="oW"></div></fieldset>
+   <p class="sum" aria-live="polite" id="sum"></p>
+   <a class="btn" id="send"><svg aria-hidden="true"><use href="#wa"/></svg>Send this idea on WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<section class="wrap" id="services" style="padding-bottom:var(--sec)">
+ {{ heading(c.services.heading) }}
+ <ul class="serv">
+  {% for a in c.services["items"] %}<li><h3>{{ a.title }}</h3><p>{{ a.text }}</p></li>
+  {% endfor %}
+ </ul>
+</section>
+
+<section class="steps sec" id="steps" style="padding-top:0"><div class="wrap">
+ {{ heading(c.steps.heading) }}
+ <ol>
+  {% for a in c.steps["items"] %}<li><div class="arch" data-arch="step"><div class="pic"><img src="{{ a.image }}" alt="{{ a.alt }}" loading="lazy"></div></div><span class="n">{{ loop.index }}</span><h3>{{ a.title }}</h3><p>{{ a.text }}</p></li>
+  {% endfor %}
+ </ol>
+ <div class="soc3"><a href="https://wa.me/{{ phone }}" target="_blank" rel="noopener" data-sew="hover"><span class="ico"><svg aria-hidden="true"><use href="#wa"/></svg></span><span><b>WhatsApp</b><span>{{ c.site.phone }}</span></span></a><a href="{{ c.site.youtube }}" target="_blank" rel="noopener" data-sew="hover"><span class="ico"><svg aria-hidden="true"><use href="#yt"/></svg></span><span><b>YouTube</b><span>{{ handle(c.site.youtube) }}</span></span></a><a href="{{ c.site.instagram }}" target="_blank" rel="noopener" data-sew="hover"><span class="ico"><svg aria-hidden="true"><use href="#ig"/></svg></span><span><b>Instagram</b><span>{{ handle(c.site.instagram) }}</span></span></a></div>
+</div></section>
+
+{% if c.videos.show %}<section class="sec wrap" id="videos">
+ <div class="vh"><div>{{ heading(c.videos.heading) }}<p class="lede">{{ c.videos.intro }}</p></div>
+ <div class="soc"><a class="btn b" href="{{ c.site.youtube }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#yt"/></svg>Subscribe</a><a class="btn" href="{{ c.site.instagram }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>Follow</a></div></div>
+ <ul class="vids">
+  {% for v in c.videos["items"] %}<li><a href="{{ v.url }}" target="_blank" rel="noopener"><span class="f" data-sew="hover"><img src="{{ v.image or thumb(v.url) }}" alt="" loading="lazy"></span>{{ v.title }}</a></li>
+  {% endfor %}
+ </ul>
+</section>{% endif %}
+
+{% if c.reviews.show %}<section class="rev sec" id="reviews"><div class="wrap rg">
+ <div>{{ heading(c.reviews.heading) }}<p class="score num" data-n="{{ c.stats.rating }}" data-d="1">{{ c.stats.rating }}</p><p class="stars" role="img" aria-label="{{ c.stats.rating }} out of 5 stars">★★★★★<i aria-hidden="true" style="width:{{ (c.stats.rating * 20)|round(1) }}%">★★★★★</i></p><p>{{ c.stats.reviews }} Google reviews{% if c.stats.five_star %}, {{ c.stats.five_star }} of them five stars{% endif %}</p><a class="link" href="{{ c.visit.directions }}" target="_blank" rel="noopener">Read them all on Google</a></div>
+ <div class="quotes">
+  {% for q in c.reviews["items"] %}<figure><blockquote>“{{ q.text }}”</blockquote><figcaption>{{ q.source }}</figcaption></figure>
+  {% endfor %}
+ </div>
+</div></section>{% endif %}
+
+<section class="visit sec" id="visit" style="padding-top:0"><div class="wrap">
+ {{ heading(c.visit.heading) }}
+ <div class="vg"><div><dl>
+  <div><dt>Address</dt><dd>{{ c.visit.address }}</dd></div>
+  <div><dt>Hours</dt><dd>{% for l in c.visit.hours.splitlines() %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd></div>
+  <div><dt>Phone and WhatsApp</dt><dd><a href="tel:+{{ phone }}">{{ c.site.phone }}</a></dd></div>
+ </dl>
+ <div class="act"><a class="btn b" href="{{ c.visit.directions }}" target="_blank" rel="noopener">Get directions</a><a class="link" data-wa="Hi {{ c.site.name }}, I'd like to visit. When is a good time?">Message before you visit</a></div></div>
+ <div class="map" id="map" data-sew="view">{% if c.visit.map.startswith("17.4066398,78.5924206") %}<svg viewBox="0 0 700 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sketch map showing Lohitha Boutique beside the main road in Medipally">
+  <g stroke="#fff" stroke-width="13" fill="none"><path d="M-20 95L720 -80M-20 205L720 30M40 480L-10 180M150 480L60 -20M262 500L170 -20M470 480L345 -20M585 480L470 -20M700 480L590 -20M-20 450L720 300M250 400L720 262"/></g>
+  <path d="M-20 372L330 262L720 130" stroke="#C6D0EE" stroke-width="34" fill="none"/><path d="M-20 372L330 262L720 130" stroke="#F8BE1B" stroke-width="24" fill="none"/>
+  <path d="M395 330h92v62h-80z" fill="#D9EBD9"/>
+  <g font-family="Anek Latin Variable,sans-serif" font-size="15" fill="#56608A"><text transform="translate(80 349) rotate(-17.500)" fill="#0C1C57" font-weight="600">Main road</text><text x="405" y="417">Vijaya Ratna School</text><circle cx="600" cy="150" r="6" fill="#17348F"/><text x="545" y="128">KLM Fashion Mall</text></g>
+  <path d="M330 246c-26-34-34-46-34-62a34 34 0 0 1 68 0c0 16-8 28-34 62Z" fill="#17348F"/><circle cx="330" cy="184" r="12" fill="#F8BE1B"/>
+  <text x="330" y="136" text-anchor="middle" font-family="Tiro Telugu,serif" font-size="25" fill="#17348F">Lohitha Boutique</text>
+ </svg>{% endif %}</div></div>
+</div></section>
+</main>
+<footer><div class="temple"></div><div class="wrap"><span class="te" lang="te">లోహిత</span><div class="fi"><a href="https://wa.me/{{ phone }}" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="ico"><svg aria-hidden="true"><use href="#wa"/></svg></span></a><a href="{{ c.site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube"><span class="ico"><svg aria-hidden="true"><use href="#yt"/></svg></span></a><a href="{{ c.site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram"><span class="ico"><svg aria-hidden="true"><use href="#ig"/></svg></span></a></div><span>{{ c.site.name }}</span><button class="mo" id="mo" type="button">Turn animations off</button></div><a class="by" href="https://www.manima.co.in" target="_blank" rel="noopener"><img src="/static/manima.webp" width="440" height="382" alt=""><span>Designed and developed by <b>Manima</b><em>www.manima.co.in</em></span></a></footer>
+
+<div class="dock"><a href="https://wa.me/{{ phone }}" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="ico"><svg aria-hidden="true"><use href="#wa"/></svg></span></a><a href="{{ c.site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube"><span class="ico"><svg aria-hidden="true"><use href="#yt"/></svg></span></a><a href="{{ c.site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram"><span class="ico"><svg aria-hidden="true"><use href="#ig"/></svg></span></a></div>
+<dialog id="dlg" aria-labelledby="dt"><button class="x" aria-label="Close">×</button><div class="look"><img id="di" alt=""><div><p class="disp" id="dt" style="margin:0;color:var(--royal)"></p><p id="dd"></p><a class="btn" id="da" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Ask about this blouse</a></div></div></dialog>
+
+<script id="site-data" type="application/json">{{ site_data|tojson }}</script>
+<script src="/static/site.js?v={{ version }}"></script>
+</body>
+</html>
